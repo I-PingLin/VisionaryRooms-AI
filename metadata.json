@@ -1,0 +1,7 @@
+{
+  "name": "VisionaryRooms AI",
+  "description": "An interactive AI-powered interior design consultant that reimagines your living space using Gemini and Imagen 4.0. Upload a photo, swap styles, and chat to refine details.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
